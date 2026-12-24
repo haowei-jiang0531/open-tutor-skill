@@ -1,0 +1,11 @@
+{
+  "rev": 0,
+  "op": "design",
+  "data": {"brief": {
+    "goal": "Compare two routes on an invented walking map.",
+    "outcome": "Use scale and terrain to explain a route choice.",
+    "kind": "decide",
+    "experience": "new",
+    "minutes": 20
+  }}
+}

@@ -1,0 +1,24 @@
+# Publish project files by explicit inclusion. Local work is private by default.
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/README.zh-CN.md
+!/tutor.py
+!/AGENTS.md
+!/CLAUDE.md
+!/GEMINI.md
+!/.agents/
+!/.claude/
+!/tests/
+!/examples/
+!/.github/
+**/.tutor/
+**/learning/
+**/__pycache__/
+**/.env*
+**/*.pyc
+**/*.zip
+**/.ruff_cache/
+**/.venv/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Tutor"
+  short_description: "Design and adapt learning sessions to a learner’s goal"
+  default_prompt: "Use $open-tutor to turn my goal into a practical session and coach me through the first step."

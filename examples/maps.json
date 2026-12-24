@@ -1,0 +1,14 @@
+{
+  "goal": "Read a walking map with confidence",
+  "outcome": "Choose between two trails and defend the choice with evidence from the map.",
+  "kind": "decide",
+  "experience": "new",
+  "minutes": 20,
+  "constraints": "Use an invented map. No location data.",
+  "verification": "optional",
+  "rationale": "A short comparison makes the tradeoff visible before the learner makes a choice.",
+  "units": [
+    {"id": "scale", "title": "Map scale", "outcome": "Estimate a route's length and explain the units."},
+    {"id": "routes", "title": "Trail choice", "outcome": "Justify a route under a time constraint.", "needs": ["scale"]}
+  ]
+}
